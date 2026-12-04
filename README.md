@@ -1,8 +1,5 @@
 <div align="center">
 
-  <!-- Волновой баннер-шапка -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=210&section=header&text=Hi%20there!%20%F0%9F%91%8B&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20%26%20Python%20Developer&descAlignY=60&descSize=20" width="100%" alt="Header Banner" />
-
   <!-- Анимированная строка специализаций -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Web+%26+Python+Programmer;Full-Stack+Development+(React+%2F+Next.js+%2F+NestJS);Backend%2C+APIs+%26+Automation+(Python+%2F+.NET+%2F+PHP)" alt="Typing SVG" />
@@ -41,9 +38,7 @@
 
 ### 📊 GitHub Analytics
 
-<!-- Замените YOUR_USERNAME на ваш никнейм на GitHub -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+<img height="165" src="https://streak-stats.demolab.com?user=xorascs&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 
 </div>
 
